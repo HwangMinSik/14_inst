@@ -1,0 +1,36 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Thu Mar 21 14:16:54 2024
+# Process ID: 22880
+# Current directory: C:/Users/sik00/OneDrive/Verilog/14inst_Proc/ALU
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent24252 C:\Users\sik00\OneDrive\Verilog\14inst_Proc\ALU\ALU.xpr
+# Log file: C:/Users/sik00/OneDrive/Verilog/14inst_Proc/ALU/vivado.log
+# Journal file: C:/Users/sik00/OneDrive/Verilog/14inst_Proc/ALU\vivado.jou
+# Running On: BOOK-54HLJTHRQ8, OS: Windows, CPU Frequency: 2189 MHz, CPU Physical cores: 4, Host memory: 16715 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/sik00/OneDrive/Verilog/14inst_Proc/ALU/ALU.xpr
+update_compile_order -fileset sources_1
+close [ open C:/Users/sik00/OneDrive/Verilog/14inst_Proc/ALU/ALU.srcs/sources_1/new/tb_ALU.v w ]
+add_files C:/Users/sik00/OneDrive/Verilog/14inst_Proc/ALU/ALU.srcs/sources_1/new/tb_ALU.v
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+launch_simulation
+source tb_ALU.tcl
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+set_property used_in_implementation false [get_files  C:/Users/sik00/OneDrive/Verilog/14inst_Proc/ALU/ALU.srcs/sources_1/new/tb_ALU.v]
+set_property used_in_synthesis false [get_files  C:/Users/sik00/OneDrive/Verilog/14inst_Proc/ALU/ALU.srcs/sources_1/new/tb_ALU.v]
+refresh_design
+update_compile_order -fileset sources_1
+refresh_design
+close_design
+save_wave_config {C:/Users/sik00/OneDrive/Verilog/14inst_Proc/ALU/tb_ALU_behav.wcfg}
+add_files -fileset sim_1 -norecurse C:/Users/sik00/OneDrive/Verilog/14inst_Proc/ALU/tb_ALU_behav.wcfg
+set_property xsim.view C:/Users/sik00/OneDrive/Verilog/14inst_Proc/ALU/tb_ALU_behav.wcfg [get_filesets sim_1]
+close_sim
+synth_design -rtl -rtl_skip_mlo -name rtl_1

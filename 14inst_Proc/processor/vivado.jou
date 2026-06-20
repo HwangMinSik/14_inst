@@ -1,0 +1,37 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Thu Jun 18 20:15:34 2026
+# Process ID: 26020
+# Current directory: C:/Users/PC/Desktop/14inst_Proc/processor
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent14324 C:\Users\PC\Desktop\14inst_Proc\processor\processor.xpr
+# Log file: C:/Users/PC/Desktop/14inst_Proc/processor/vivado.log
+# Journal file: C:/Users/PC/Desktop/14inst_Proc/processor\vivado.jou
+# Running On        :20265427-p01
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26200
+# Processor Detail  :Intel(R) Core(TM) Ultra 7 258V
+# CPU Frequency     :3302 MHz
+# CPU Physical cores:8
+# CPU Logical cores :8
+# Host memory       :33880 MB
+# Swap memory       :2147 MB
+# Total Virtual     :36028 MB
+# Available Virtual :18466 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/PC/Desktop/14inst_Proc/processor/processor.xpr
+update_compile_order -fileset sources_1
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+save_project_as project_1 C:/Users/PC/project_1 -force
+launch_simulation
+open_wave_config C:/Users/PC/Desktop/14inst_Proc/processor/tb_processor_behav.wcfg
+source tb_processor.tcl
+run 10 us
+run 10 us
+restart
+run 13 us
+save_wave_config {C:/Users/PC/Desktop/14inst_Proc/processor/tb_processor_behav.wcfg}
+close_sim

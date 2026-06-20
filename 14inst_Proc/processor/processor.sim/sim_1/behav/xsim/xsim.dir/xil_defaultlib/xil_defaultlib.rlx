@@ -1,0 +1,16 @@
+0.7
+2020.2
+Nov  8 2024
+22:36:57
+C:/Users/PC/Desktop/14inst_Proc/processor/processor.sim/sim_1/behav/xsim/glbl.v,1697210495,verilog,,,,glbl,,,,,,,,
+C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/ALU/ALU.srcs/sources_1/new/ALU.v,1705642203,verilog,,C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/Data_Memory/Data_Memory.srcs/sources_1/new/Data_Memory.v,,ALU,,,,,,,,
+C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/Data_Memory/Data_Memory.srcs/sources_1/new/Data_Memory.v,1705462505,verilog,,C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/PC/PC.srcs/sources_1/imports/new/PC.v,,Data_Memory,,,,,,,,
+C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/PC/PC.srcs/sources_1/imports/new/PC.v,1705641986,verilog,,C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/control/control.srcs/sources_1/new/control.v,,PC,,,,,,,,
+C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/control/control.srcs/sources_1/new/control.v,1705886440,verilog,,C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/extender/extender.srcs/sources_1/new/extender.v,,control,,,,,,,,
+C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/extender/extender.srcs/sources_1/new/extender.v,1705640543,verilog,,C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/inst_mem/inst_mem.srcs/sources_1/imports/new/inst_mem.v,,extender,,,,,,,,
+C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/inst_mem/inst_mem.srcs/sources_1/imports/new/inst_mem.v,1781914224,verilog,,C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/inst_split/inst_split.srcs/sources_1/imports/14inst_Proc/inst_split.v,,inst_mem,,,,,,,,
+C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/inst_split/inst_split.srcs/sources_1/imports/14inst_Proc/inst_split.v,1705488089,verilog,,C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/jmp.v,,inst_split,,,,,,,,
+C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/regfile/regfile.srcs/sources_1/imports/new/regfile.v,1705885664,verilog,,C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/tb_processor.v,,regfile,,,,,,,,
+C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/jmp.v,1705883021,verilog,,C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/processor.v,,jmp,,,,,,,,
+C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/processor.v,1705883400,verilog,,C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/regfile/regfile.srcs/sources_1/imports/new/regfile.v,,processor,,,,,,,,
+C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/tb_processor.v,1705643222,verilog,,,,tb_processor,,,,,,,,

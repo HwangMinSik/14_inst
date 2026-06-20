@@ -1,0 +1,22 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/ALU/ALU.srcs/sources_1/new/ALU.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/Data_Memory/Data_Memory.srcs/sources_1/new/Data_Memory.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Data_Memory
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/PC/PC.srcs/sources_1/imports/new/PC.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module PC
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/control/control.srcs/sources_1/new/control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module control
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/extender/extender.srcs/sources_1/new/extender.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module extender
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/inst_mem/inst_mem.srcs/sources_1/imports/new/inst_mem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module inst_mem
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/inst_split/inst_split.srcs/sources_1/imports/14inst_Proc/inst_split.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module inst_split
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/jmp.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module jmp
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/processor.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module processor
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/regfile/regfile.srcs/sources_1/imports/new/regfile.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module regfile
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/tb_processor.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_processor

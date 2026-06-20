@@ -1,0 +1,110 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Wed Mar  4 10:52:50 2026
+# Process ID         : 3912
+# Current directory  : C:/Users/PC/Desktop/14inst_Proc/processor
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent11436 C:\Users\PC\Desktop\14inst_Proc\processor\processor.xpr
+# Log file           : C:/Users/PC/Desktop/14inst_Proc/processor/vivado.log
+# Journal file       : C:/Users/PC/Desktop/14inst_Proc/processor\vivado.jou
+# Running On         : DESKTOP-NGNBV87
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) Ultra 7 258V
+# CPU Frequency      : 3302 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 8
+# Host memory        : 33880 MB
+# Swap memory        : 68719 MB
+# Total Virtual      : 102600 MB
+# Available Virtual  : 80690 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/PC/Desktop/14inst_Proc/processor/processor.xpr
+INFO: [Project 1-313] Project file moved from 'C:/Users/sik00/OneDrive/Verilog/14inst_Proc/processor' since last save.
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/Users/PC/Desktop/14inst_Proc/processor/processor.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [Project 1-230] Project 'processor.xpr' upgraded for this version of Vivado.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.2/data/ip'.
+update_compile_order -fileset sources_1
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+Command: synth_design -rtl -rtl_skip_mlo -name rtl_1
+Starting synth_design
+Using part: xc7k70tfbv676-1
+Top: processor
+INFO: [Device 21-403] Loading part xc7k70tfbv676-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {17-179}  -suppress '. The existing rule will be replaced.
+INFO: [Synth 8-7075] Helper process launched with PID 12716
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1809.492 ; gain = 468.738
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11241] undeclared symbol 'jump', assumed default net type 'wire' [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/processor.v:12]
+INFO: [Synth 8-11241] undeclared symbol 'reg2Loc', assumed default net type 'wire' [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/processor.v:15]
+INFO: [Synth 8-11241] undeclared symbol 'regwrite', assumed default net type 'wire' [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/processor.v:16]
+INFO: [Synth 8-11241] undeclared symbol 'MemtoReg', assumed default net type 'wire' [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/processor.v:16]
+INFO: [Synth 8-11241] undeclared symbol 'ALUSrc', assumed default net type 'wire' [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/processor.v:17]
+INFO: [Synth 8-11241] undeclared symbol 'zero', assumed default net type 'wire' [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/processor.v:17]
+INFO: [Synth 8-11241] undeclared symbol 'MemRead', assumed default net type 'wire' [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/processor.v:18]
+INFO: [Synth 8-11241] undeclared symbol 'MemWrite', assumed default net type 'wire' [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/processor.v:18]
+INFO: [Synth 8-11241] undeclared symbol 'Branch', assumed default net type 'wire' [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/processor.v:21]
+INFO: [Synth 8-11241] undeclared symbol 'Cond_Branch', assumed default net type 'wire' [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/processor.v:21]
+INFO: [Synth 8-6157] synthesizing module 'processor' [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/processor.v:2]
+INFO: [Synth 8-6157] synthesizing module 'PC' [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/PC/PC.srcs/sources_1/imports/new/PC.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'PC' (0#1) [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/PC/PC.srcs/sources_1/imports/new/PC.v:2]
+WARNING: [Synth 8-689] width (32) of port connection 'PCin' does not match port width (8) of module 'PC' [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/processor.v:12]
+INFO: [Synth 8-6157] synthesizing module 'inst_mem' [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/inst_mem/inst_mem.srcs/sources_1/imports/new/inst_mem.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'inst_mem' (0#1) [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/inst_mem/inst_mem.srcs/sources_1/imports/new/inst_mem.v:2]
+INFO: [Synth 8-6157] synthesizing module 'extender' [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/extender/extender.srcs/sources_1/new/extender.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'extender' (0#1) [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/extender/extender.srcs/sources_1/new/extender.v:2]
+INFO: [Synth 8-6157] synthesizing module 'inst_split' [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/inst_split/inst_split.srcs/sources_1/imports/14inst_Proc/inst_split.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'inst_split' (0#1) [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/inst_split/inst_split.srcs/sources_1/imports/14inst_Proc/inst_split.v:2]
+INFO: [Synth 8-6157] synthesizing module 'regfile' [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/regfile/regfile.srcs/sources_1/imports/new/regfile.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'regfile' (0#1) [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/regfile/regfile.srcs/sources_1/imports/new/regfile.v:2]
+INFO: [Synth 8-6157] synthesizing module 'ALU' [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/ALU/ALU.srcs/sources_1/new/ALU.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'ALU' (0#1) [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/ALU/ALU.srcs/sources_1/new/ALU.v:2]
+INFO: [Synth 8-6157] synthesizing module 'Data_Memory' [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/Data_Memory/Data_Memory.srcs/sources_1/new/Data_Memory.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'Data_Memory' (0#1) [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/Data_Memory/Data_Memory.srcs/sources_1/new/Data_Memory.v:2]
+INFO: [Synth 8-6157] synthesizing module 'control' [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/control/control.srcs/sources_1/new/control.v:2]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/control/control.srcs/sources_1/new/control.v:18]
+WARNING: [Synth 8-567] referenced signal 'inst' should be on the sensitivity list [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/control/control.srcs/sources_1/new/control.v:51]
+INFO: [Synth 8-6155] done synthesizing module 'control' (0#1) [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/imports/14inst_Proc/control/control.srcs/sources_1/new/control.v:2]
+INFO: [Synth 8-6157] synthesizing module 'jmp' [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/jmp.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'jmp' (0#1) [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/jmp.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'processor' (0#1) [C:/Users/PC/Desktop/14inst_Proc/processor/processor.srcs/sources_1/new/processor.v:2]
+WARNING: [Synth 8-7129] Port MemRead in module Data_Memory is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1916.840 ; gain = 576.086
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1916.840 ; gain = 576.086
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1916.840 ; gain = 576.086
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1916.840 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1984.039 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+RTL Elaboration Complete:  : Time (s): cpu = 00:00:12 ; elapsed = 00:00:09 . Memory (MB): peak = 2207.398 ; gain = 866.645
+37 Infos, 4 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:14 ; elapsed = 00:00:17 . Memory (MB): peak = 2207.398 ; gain = 1019.797
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed Mar  4 10:54:25 2026...
